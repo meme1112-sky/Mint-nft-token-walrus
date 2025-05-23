@@ -19,7 +19,7 @@ umi.use(signerIdentity(signer));
 
 // === Metadata to upload
 const metadata = {
-  name: 'First Walrus NFT',
+  name: 'Wonderful Warlus',
   symbol: 'DEV',
   description: 'Minted on Devnet using Umi + Walrus',
   image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2VAt17lwjC7vya4jHdLx2nK7ILxaplqIYzvDfulbFBqyx31ZVpJslPTp1WwtbSxZwMyDacg&s', // Replace with actual image
