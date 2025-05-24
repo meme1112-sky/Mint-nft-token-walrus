@@ -10,7 +10,8 @@
     "@metaplex-foundation/umi-uploader-irys": "^1.2.0",
     "@solana/web3.js": "^1.98.2",
     "bs58": "^6.0.0",
-    "dotenv": "^16.5.0"
+    "dotenv": "^16.5.0",
+    "node-fetch": "^3.3.2"
   },
   "devDependencies": {
     "@types/bs58": "^4.0.4",
@@ -21,7 +22,7 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "ts-node src/upload-metadata.ts"
+    "start": "node init && ts-node src/upload-metadata.ts"
   },
   "keywords": [],
   "author": "",
